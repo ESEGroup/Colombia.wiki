@@ -12,33 +12,28 @@ Sist. de Agendamento: O próprio sistema de agendamento, que atualiza autonomame
 
 **Casos de Uso**
 
-Caso de Uso UC01 – Criar Usuário
+Caso de Uso UC01 – Criar Usuário  
+Breve Descrição  
+Cria um perfil de usuário cadastrando suas informações na base de dados interna do sistema.  
+Atores  
+-  
+Pré-Condições  
+-  
 
-Breve Descrição
+Fluxo Principal  
+1. Usuário seleciona opção para criar um novo perfil de usuário.  
+2. Sistema exibe formulário para ser preenchido. [E1]  
+3. Usuário preenche o formulário com as informações correspondentes e confirma a ação.  
+4. Sistema verifica se o ID de usuário inserido não consta na base de dados interna. [A1]  
+5. Sistema verifica se as informações inseridas existem na base de dados externa e se são coerentes. [A2]  
+6. Sistema define o tipo de perfil de usuário criado, o registra na base de dados interna e exibe mensagem de sucesso [MSG01]. Encerra o caso de uso.  
 
-Cria um perfil de usuário cadastrando suas informações na base de dados interna do sistema.
+Fluxos Alternativos  
+A1 – ID de usuário inserido existe na base de dados interna  
+A1.1. Sistema exibe mensagem de erro de ID de usuário criado [MSG02].  
+A1.2. Sistema retorna ao passo 2.  
 
-Atores
--
-
-Pré-Condições
--
-
-Fluxo Principal
-
-1. Usuário seleciona opção para criar um novo perfil de usuário.
-2. Sistema exibe formulário para ser preenchido. [E1]
-3. Usuário preenche o formulário com as informações correspondentes e confirma a ação.
-4. Sistema verifica se o ID de usuário inserido não consta na base de dados interna. [A1]
-5. Sistema verifica se as informações inseridas existem na base de dados externa e se são coerentes. [A2]
-6. Sistema define o tipo de perfil de usuário criado, o registra na base de dados interna e exibe mensagem de sucesso [MSG01]. Encerra o caso de uso.
-
-Fluxos Alternativos
-A1 – ID de usuário inserido existe na base de dados interna
-A1.1. Sistema exibe mensagem de erro de ID de usuário criado [MSG02].
-A1.2. Sistema retorna ao passo 2.
-
-A2 – Informações de usuário inseridas são inválidas ou inexistentes
+A2 – Informações de usuário inseridas são inválidas ou inexistentes  
 A2.1. Sistema exibe mensagem de erro de criação de usuário [MSG03].
 A2.2. Sistema retorna ao passo 2.
 
