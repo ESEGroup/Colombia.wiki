@@ -3,6 +3,8 @@
 * [Diagrama de Classes](https://www.dropbox.com/s/0x6ijiuf7mhxoxm/Diagrama%20de%20Classes.pdf?dl=0) 
 * [Plano de Testes] (https://poliufrjbr-my.sharepoint.com/personal/p_sales_poli_ufrj_br/_layouts/15/guestaccess.aspx?guestaccesstoken=g8nhpJpT66aVPnie4nzVJvi8TMmflsnVfqVW%2fdB1acA%3d&docid=09b7f4e42dfca426ebb18ba8b793ec143&rev=1)
 * [Planejamento das Releases](https://docs.google.com/a/poli.ufrj.br/spreadsheets/d/1uwdAgNx9kZul7iUmpQJOt2NJGsHvSVAbuoDIDGVvgO4/edit?usp=sharing) 
+* [Apresentação](https://drive.google.com/a/poli.ufrj.br/file/d/0B5LPGJQ4_oxCRE9PY3J1R1oyeVE/view?usp=sharing)
+ 
 
 # Panorama Geral: 
 O Utiliza UFRJ é um sistema para agendamento de salas e equipamentos disponíveis na UFRJ por parte de funcionários. A plataforma visa organizar e facilitar o gerenciamento destes recursos que, por muitas vezes, se perdem de mãos em mãos. 
